@@ -1,0 +1,11 @@
+.container {
+  text-align: center;
+  padding: 40px;
+  color: #000000;
+}
+
+img {
+  width: 70%;
+  margin-top: 20px;
+  border-radius: 10px;
+}

@@ -1,0 +1,110 @@
+h1 {
+  text-align: center;
+  margin: 50px 0;
+  font-size: 40px;
+}
+
+.cards-principales {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 25vh;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.card-grande {
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+}
+
+.card-grande:hover {
+  transform: scale(1.03);
+}
+
+.card-bares {
+  background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/c6/09/75/exterior.jpg?w=900&h=-1&s=1');
+}
+
+.card-cervecerias {
+  background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/ab/cc/07/ambiente-expendido-comida.jpg?w=1100&h=1100&s=1');
+}
+
+.card-restaurantes {
+  background-image: url('https://cdn0.bodas.net/vendor/81597/3_2/960/jpg/file-1657184034913_1_81597-165718403746367.jpeg');
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background 0.4s ease;
+}
+
+.card-grande:hover .overlay {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.subcards {
+  padding: 50px;
+}
+
+.cards-secundarias {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card-pequena {
+  background: #24365a;
+  border-radius: 12px;
+  width: 250px;
+  height: 130px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card-pequena:hover {
+  transform: scale(1.05);
+}
+
+.nombre {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+
+}
+
+.lugar {
+  margin-top: 10px;
+  font-size: 20px;
+  color: white;
+
+}

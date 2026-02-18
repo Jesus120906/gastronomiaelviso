@@ -1,0 +1,56 @@
+<div class="form-container">
+  <h1>Nuevo Bar</h1>
+
+  <form #barForm="ngForm" (ngSubmit)="enviar(barForm)">
+
+    <label>Nombre del Bar</label>
+    <input
+      type="text"
+      [(ngModel)]="bar.nombre"
+      name="nombre"
+      required
+      minlength="3"
+      #nombre="ngModel"
+    >
+
+    <small *ngIf="nombre.invalid && (nombre.touched || enviado)">
+      El nombre es obligatorio.
+    </small>
+
+    <label>¿Qué tipo de negocio es?</label>
+    <select
+      [(ngModel)]="bar.actividad"
+      name="actividad"
+      required
+      #actividad="ngModel"
+    >
+      <option value="" disabled selected>Seleccione una opción</option>
+      <option value="Cerveceria">Cervecerías</option>
+      <option value="Bar">Bares</option>
+      <option value="Restaurante">Restaurante</option>
+    </select>
+
+    <small *ngIf="actividad.invalid && (actividad.touched || enviado)">
+      Selecciona un tipo de negocio.
+    </small>
+
+    <label>Localización</label>
+    <input
+      type="text"
+      [(ngModel)]="bar.lugar"
+      name="lugar"
+      required
+      minlength="3"
+      #lugar="ngModel"
+    >
+
+    <small *ngIf="lugar.invalid && (lugar.touched || enviado)">
+      Introduce una localización válida.
+    </small>
+
+    <button type="submit">
+      Crear Bar
+    </button>
+
+  </form>
+</div>

@@ -1,0 +1,67 @@
+<h1>Categorías</h1>
+
+<div class="cards-principales">
+
+
+  <!-- 🔹 CERVECERÍAS -->
+  <div class="card-grande card-cervecerias" (click)="seleccionar('cervecerias')">
+    <div class="overlay">
+      Cervecerías
+    </div>
+  </div>
+
+  
+  <!-- 🔹 BARES -->
+  <div class="card-grande card-bares" (click)="seleccionar('bares')">
+    <div class="overlay">
+      Bares
+    </div>
+  </div>
+
+  <!-- 🔹 RESTAURANTES -->
+  <div class="card-grande card-restaurantes" (click)="seleccionar('restaurantes')">
+    <div class="overlay">
+      Restaurantes
+    </div>
+  </div>
+
+</div>
+
+<div class="subcards" *ngIf="categoriaSeleccionada">
+
+  <h2>{{ categoriaSeleccionada | titlecase }}</h2>
+
+  <!-- 🔹 BARES -->
+  <div *ngIf="categoriaSeleccionada === 'bares'" class="cards-secundarias">
+
+   
+    <div class="card-pequena" *ngFor="let b of bares">
+      <h3 class="nombre">{{ b.nombre }}</h3>
+      <p class="lugar">{{ b.lugar }}</p>
+    </div>
+
+  </div>
+
+  <!-- 🔹 CERVECERÍAS -->
+  <div *ngIf="categoriaSeleccionada === 'cervecerias'" class="cards-secundarias">
+
+   
+    <div class="card-pequena" *ngFor="let c of cervecerias">
+      <h3 class="nombre">{{ c.nombre }}</h3>
+      <p class="lugar">{{ c.lugar }}</p>
+    </div>
+
+  </div>
+
+  <!-- 🔹 RESTAURANTES -->
+  <div *ngIf="categoriaSeleccionada === 'restaurantes'" class="cards-secundarias">
+
+
+    <div class="card-pequena" *ngFor="let r of restaurantes">
+      <h3 class="nombre">{{ r.nombre }}</h3>
+      <p class="lugar">{{ r.lugar }}</p>
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,16 @@
+h1 {
+  text-align: center;
+  color: #004aad;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  border: 2px solid #004aad;
+  padding: 20px;
+  border-radius: 10px;
+}
